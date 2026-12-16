@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ice Cream Brand Name Contest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="hero">
+            <p class="tagline">SOMETHING SWEET IS COMING</p>
+
+            <h1>Help Name Our<br>Ice Cream Brand!</h1>
+
+            <p>We are creating something delicious.
+                Help us find the perfect name!</p>
+
+            <div class="icecreams">🍓 🍦 🍫</div>
+        </header>
+
+        <section class="content">
+
+            <div class="offer">
+                <h2>25% OFF</h2>
+                <h3>ONE WHOLE MONTH 🎁</h3>
+                <p>One lucky winner gets an exclusive gift card!</p>
+            </div>
+
+            <form id="contestForm">
+
+                <label for="person">Your Name *</label>
+                <input
+                    type="text"
+                    id="person"
+                    name="entry.27445080"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="phone">Mobile Number *</label>
+                <input
+                    type="tel"
+                    id="phone"
+                    name="entry.1659438195"
+                    placeholder="10-digit number"
+                    pattern="[0-9]{10}"
+                    maxlength="10"
+                    required
+                >
+
+                <label for="instagram">Instagram Username *</label>
+                <input
+                    type="text"
+                    id="instagram"
+                    name="entry.1985549766"
+                    placeholder="Enter Instagram username"
+                    required
+                >
+
+                <label for="letter">Choose Starting Letter *</label>
+                <select id="letter" name="entry.1619898578" required>
+                    <option value="">Select a letter</option>
+                    <option value="A">A</option>
+                    <option value="V">V</option>
+                    <option value="M">M</option>
+                </select>
+
+                <label for="brand">Suggest Your Brand Name *</label>
+                <input
+                    type="text"
+                    id="brand"
+                    name="entry.922029450"
+                    placeholder="Enter your creative name"
+                    required
+                >
+
+                <button type="submit" id="submitBtn">
+                    Submit My Idea 🍦
+                </button>
+
+                <p id="message" role="status" aria-live="polite"></p>
+
+            </form>
+
+            <p class="footer">
+                Thank you for being part of our sweet journey ❤️
+            </p>
+
+        </section>
+    </main>
+
+    <!-- Google Forms response iframe -->
+    <iframe
+        name="googleFormFrame"
+        id="googleFormFrame"
+        title="Google Form submission"
+        hidden>
+    </iframe>
+
+    <script src="script.js"></script>
+</body>
+</html>

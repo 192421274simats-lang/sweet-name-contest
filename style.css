@@ -1,0 +1,155 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffe1e8, #fff0e5);
+    color: #68434b;
+    padding: 25px 15px;
+}
+
+.container {
+    max-width: 590px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(120, 50, 70, 0.12);
+}
+
+.hero {
+    background: linear-gradient(135deg, #ef83a5, #f6a0b7);
+    color: white;
+    text-align: center;
+    padding: 55px 25px 40px;
+}
+
+.tagline {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 32px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    line-height: 1.2;
+    margin-bottom: 28px;
+}
+
+.hero p {
+    line-height: 1.6;
+}
+
+.icecreams {
+    font-size: 35px;
+    margin-top: 25px;
+    word-spacing: 18px;
+}
+
+.content {
+    padding: 22px;
+}
+
+.offer {
+    background: linear-gradient(120deg, #fff0dc, #ffe5ed);
+    border: 1px dashed #e9b4bd;
+    border-radius: 20px;
+    text-align: center;
+    padding: 25px 10px;
+    margin-bottom: 55px;
+}
+
+.offer h2 {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.offer h3 {
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+.offer p {
+    font-size: 14px;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 18px 5px 9px;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #e7cbd2;
+    border-radius: 13px;
+    font-size: 15px;
+    outline: none;
+    background: #fffafd;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #ed82a4;
+    box-shadow: 0 0 0 3px #fce5ed;
+}
+
+button {
+    width: 100%;
+    margin-top: 28px;
+    padding: 17px;
+    border: none;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #ed7097, #e94d80);
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#message {
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+#message.success {
+    color: #24834d;
+}
+
+#message.error {
+    color: #c0392b;
+}
+
+.footer {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 35px;
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .content {
+        padding: 18px;
+    }
+}
